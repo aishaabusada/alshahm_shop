@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "509966867964",
+    "project_id": "alshahm-shop",
+    "storage_bucket": "alshahm-shop.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509966867964:android:80c1bd68c2393882a62679",
+        "android_client_info": {
+          "package_name": "com.example.alshahm_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJuIWgoepfdId4ED01-pon6BWEKT28EGc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

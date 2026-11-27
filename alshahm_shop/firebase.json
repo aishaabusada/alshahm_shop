@@ -1,0 +1,36 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "alshahm-shop",
+          "appId": "1:509966867964:android:80c1bd68c2393882a62679",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "alshahm-shop",
+          "configurations": {
+            "android": "1:509966867964:android:80c1bd68c2393882a62679",
+            "web": "1:509966867964:web:c8ced8aeeac3b376a62679"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
